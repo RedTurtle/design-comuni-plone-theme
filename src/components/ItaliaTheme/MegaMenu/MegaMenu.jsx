@@ -252,8 +252,6 @@ const MegaMenu = ({ item, pathname, index = 0 }) => {
       }
     }
 
-    const megamenuRows = Math.max(1, ...childrenGroups.map((g) => g.length));
-
     const showMoreLabel =
       item.showMoreText?.length > 0
         ? item.showMoreText
@@ -299,73 +297,84 @@ const MegaMenu = ({ item, pathname, index = 0 }) => {
           >
             <Row>
               <Col lg={hasBlocks ? 6 : 12}>
-                <LinkList
-                  className="bordered megamenu-link-list"
-                  aria-label={item.title ?? ''}
-                  style={{
-                    gridTemplateColumns: `repeat(${max_cols}, minmax(0, 1fr))`,
-                    gridTemplateRows: `repeat(${megamenuRows}, auto)`,
-                  }}
-                >
-                  {childrenGroups.map((group, colIndex) =>
-                    group.map((child, idx) => {
-                      return (
-                        <li
-                          key={child['@id'] + colIndex + '_' + idx}
-                          className={cx({ 'column-start': idx === 0 })}
-                          style={{ gridColumn: colIndex + 1, gridRow: idx + 1 }}
-                        >
-                          {child.showAsHeader ? (
-                            <h3
-                              className={cx('list-item', {
-                                active: isChildActive(
-                                  flattenToAppURL(child['@id']),
-                                  pathname,
-                                ),
-                              })}
-                            >
+                <div className="link-list-wrapper">
+                  {/* A single list for assistive technologies, one <ul> per
+                      visual column: columns flow independently, so a long
+                      item doesn't stretch the items beside it. */}
+                  <div
+                    role="list"
+                    className="megamenu-link-list"
+                    aria-label={item.title ?? ''}
+                    style={{
+                      gridTemplateColumns: `repeat(${max_cols}, minmax(0, 1fr))`,
+                    }}
+                  >
+                    {childrenGroups.map((group, colIndex) => (
+                      <LinkList
+                        noWrapper
+                        role="none"
+                        className="bordered"
+                        key={'group_' + colIndex}
+                      >
+                        {group.map((child, idx) => (
+                          // role is not redundant: the parent ul has role="none"
+                          // eslint-disable-next-line jsx-a11y/no-redundant-roles
+                          <li
+                            key={child['@id'] + colIndex + '_' + idx}
+                            role="listitem"
+                          >
+                            {child.showAsHeader ? (
+                              <h3
+                                className={cx('list-item', {
+                                  active: isChildActive(
+                                    flattenToAppURL(child['@id']),
+                                    pathname,
+                                  ),
+                                })}
+                              >
+                                <ConditionalLink
+                                  item={child}
+                                  title={child.title}
+                                  condition={!!child['@id']}
+                                  key={child['@id']}
+                                  onClick={() => setMenuStatus(false)}
+                                  aria-current={
+                                    isChildActive(
+                                      flattenToAppURL(child['@id']),
+                                      pathname,
+                                      true,
+                                    )
+                                      ? 'page'
+                                      : undefined
+                                  }
+                                >
+                                  <span>{child.title}</span>
+                                </ConditionalLink>
+                              </h3>
+                            ) : (
                               <ConditionalLink
                                 item={child}
                                 title={child.title}
                                 condition={!!child['@id']}
                                 key={child['@id']}
                                 onClick={() => setMenuStatus(false)}
-                                aria-current={
-                                  isChildActive(
+                                className={cx('list-item', {
+                                  active: isChildActive(
                                     flattenToAppURL(child['@id']),
                                     pathname,
                                     true,
-                                  )
-                                    ? 'page'
-                                    : undefined
-                                }
+                                  ),
+                                })}
                               >
                                 <span>{child.title}</span>
                               </ConditionalLink>
-                            </h3>
-                          ) : (
-                            <ConditionalLink
-                              item={child}
-                              title={child.title}
-                              condition={!!child['@id']}
-                              key={child['@id']}
-                              onClick={() => setMenuStatus(false)}
-                              className={cx('list-item', {
-                                active: isChildActive(
-                                  flattenToAppURL(child['@id']),
-                                  pathname,
-                                  true,
-                                ),
-                              })}
-                            >
-                              <span>{child.title}</span>
-                            </ConditionalLink>
-                          )}
-                        </li>
-                      );
-                    }),
-                  )}
-                </LinkList>
+                            )}
+                          </li>
+                        ))}
+                      </LinkList>
+                    ))}
+                  </div>
+                </div>
               </Col>
               {hasBlocks && (
                 <Col lg={6} className="m-4 m-lg-0 dropdownmenu-blocks-column">

@@ -34,17 +34,17 @@
   }
 
   .dropdown-menu {
-
     .link-list-wrapper {
-      .link-list {
-        &.megamenu-link-list {
-          @media (min-width: #{map-get($grid-breakpoints, lg)}) {
-            display: grid;
-            column-gap: $grid-gutter-width;
-            grid-auto-flow: column;
-          }
+      // one <ul> per column (see MegaMenu.jsx): columns don't share rows
+      .megamenu-link-list {
+        @media (min-width: #{map-get($grid-breakpoints, lg)}) {
+          display: grid;
+          align-items: start;
+          column-gap: $grid-gutter-width;
         }
+      }
 
+      .link-list {
         &.bordered {
           li {
             border-bottom: 1px solid rgba($link-color, 0.2);
@@ -82,7 +82,7 @@
               }
             }
             @media (min-width: #{map-get($grid-breakpoints, lg)}) {
-              &:not(:first-of-type):not(.column-start) {
+              &:not(:first-of-type) {
                 h3 {
                   margin-top: 2em !important;
                 }

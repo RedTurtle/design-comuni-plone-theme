@@ -41,6 +41,12 @@
 - ...
  -->
 
+## Versione X.X.X (dd/mm/yyyy)
+
+### Fix
+
+- Nel megamenu le colonne di link tornano indipendenti: una voce che va su più righe non allunga più le voci delle altre colonne e le righe separatrici non lasciano spazi vuoti. Gli screen reader continuano ad annunciare un unico elenco. _(**Origine / contributo**: Regione Emilia-Romagna)_
+
 ## Versione 12.17.1 (19/11/2026)
 
 ### Fix
