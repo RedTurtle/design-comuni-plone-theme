@@ -2,6 +2,7 @@
 CUSTOMIZATIONS:
 - used design-react-kit components to render form result
 - added warning message when subscription limit (if set) has been exceeded
+- checkbox values are rendered as translated Yes/No in the custom message
 */
 import React from 'react';
 import { useIntl, defineMessages } from 'react-intl';
@@ -27,6 +28,14 @@ const messages = defineMessages({
     id: 'form_reset',
     defaultMessage: 'Clear',
   },
+  formValueYes: {
+    id: 'form_formValueYes',
+    defaultMessage: 'Yes',
+  },
+  formValueNo: {
+    id: 'form_formValueNo',
+    defaultMessage: 'No',
+  },
 });
 
 const alertTransition = {
@@ -42,17 +51,49 @@ const alertTransition = {
   unmountOnExit: true,
 };
 
+const placeholder = (label, id) => '${' + getFieldName(label, id) + '}';
+
+const isChecked = (value) =>
+  value === true || value === 'true' || value === 'True';
+
 /* Function that replaces variables from the user customized message  */
-const replaceMessage = (text, sent_data) => {
-  let i = 0;
-  while (i < sent_data.length) {
-    let idField = getFieldName(sent_data[i].label, sent_data[i].field_id);
-    text = text.replaceAll('${' + idField + '}', sent_data[i].value ?? '');
-    i++;
-  }
-  text = text.replaceAll(/\$\{[^}]*\}/gm, ''); //replace empty fields with nothing
-  text = text.replaceAll('\n', '<br/>');
-  return text;
+const replaceMessage = (
+  text,
+  sentData = [],
+  subblocks = [],
+  checkboxLabels,
+) => {
+  let message = text;
+  const checkboxEntries = [];
+
+  subblocks
+    .filter((subblock) => subblock.field_type === 'checkbox')
+    .forEach((subblock) => {
+      // An unchecked checkbox is sent with the block id instead of the custom
+      // field_id, and one never touched is not sent at all.
+      const entry = sentData.find(
+        (item) =>
+          item.field_id === subblock.field_id || item.field_id === subblock.id,
+      );
+      if (entry) checkboxEntries.push(entry);
+      message = message.replaceAll(
+        placeholder(subblock.label, subblock.field_id ?? subblock.id),
+        isChecked(entry?.value) ? checkboxLabels.yes : checkboxLabels.no,
+      );
+    });
+
+  sentData
+    .filter((item) => !checkboxEntries.includes(item))
+    .forEach((item) => {
+      message = message.replaceAll(
+        placeholder(item.label, item.field_id),
+        item.value ?? '',
+      );
+    });
+
+  message = message.replaceAll(/\$\{[^}]*\}/gm, ''); //replace empty fields with nothing
+  message = message.replaceAll('\n', '<br/>');
+  return message;
 };
 
 const FormResult = ({ formState, data, resetFormState }) => {
@@ -90,6 +131,11 @@ const FormResult = ({ formState, data, resetFormState }) => {
                 __html: replaceMessage(
                   data.send_message,
                   formState.result.data,
+                  data.subblocks,
+                  {
+                    yes: intl.formatMessage(messages.formValueYes),
+                    no: intl.formatMessage(messages.formValueNo),
+                  },
                 ),
               }}
             />
