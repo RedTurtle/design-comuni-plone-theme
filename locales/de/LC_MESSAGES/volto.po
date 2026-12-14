@@ -4443,6 +4443,11 @@ msgstr ""
 msgid "sideMenuNavigation"
 msgstr ""
 
+#: components/ItaliaTheme/View/Commons/SideMenuByTitles
+# defaultMessage: Avanzamento della lettura della pagina
+msgid "sideMenuProgress"
+msgstr "Lesefortschritt der Seite"
+
 #: components/ItaliaTheme/View/Commons/TrasparenzaFields
 #: components/ItaliaTheme/View/TrasparenzaView/DettagliProcedimentiView
 # defaultMessage: Silenzio assenso/Dichiarazione dell'interessato sostitutiva del provvedimento finale
