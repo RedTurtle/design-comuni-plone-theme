@@ -1,6 +1,11 @@
 @use '../../all_variables' as *;
 
-@mixin block($subsite-secondary, $subsite-secondary-text) {
+@mixin block(
+  $subsite-primary,
+  $subsite-primary-text,
+  $subsite-secondary,
+  $subsite-secondary-text
+) {
   .cta-block {
     .cta-block-wrapper {
       background-color: $subsite-secondary;
@@ -12,6 +17,21 @@
       a {
         color: $subsite-secondary-text;
       }
+    }
+  }
+
+  .block.cta-block .cta-block-wrapper .cta-tile-text a.btn-outline-info {
+    background-color: $subsite-primary;
+    color: $subsite-primary-text;
+
+    &:hover,
+    &:focus {
+      background-color: darken($subsite-primary, 10%);
+      color: $subsite-primary-text;
+    }
+
+    .external-link {
+      fill: $subsite-primary-text;
     }
   }
 

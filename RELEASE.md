@@ -41,6 +41,12 @@
 - ...
  -->
 
+## Versione X.X.X (dd/mm/yyyy)
+
+### Fix
+
+- Nel blocco "Call to action" il pulsante ha la stessa dimensione con e senza immagine di sfondo, e ha uno sfondo pieno nel colore primario del sito (o del sottosito).
+
 ## Versione 12.18.1 (03/12/2026)
 
 - Sistemato un problema di allineamento delle voci nel megamenu. _(**Origine / contributo**: Regione Emilia-Romagna)_

@@ -130,7 +130,12 @@
         $subsite-secondary-text
       );
       @include it-contacts.block($subsite-primary, $subsite-primary-text);
-      @include it-cta.block($subsite-secondary, $subsite-secondary-text);
+      @include it-cta.block(
+        $subsite-primary,
+        $subsite-primary-text,
+        $subsite-secondary,
+        $subsite-secondary-text
+      );
       @include it-form.block(
         $subsite-primary,
         $subsite-primary-text,
