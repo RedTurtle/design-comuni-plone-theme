@@ -56,6 +56,7 @@
 
 - Nel blocco "Icone" con immagine di sfondo, il colore di sfondo scelto viene usato per definite il colore del titolo e della descrizione per essere leggibile. _(**Origine / contributo**: Regione Emilia-Romagna)_
 - I blocchi copiati o tagliati restano disponibili da incollare anche se nel browser sono aperte altre schede dello stesso sito: prima bastava navigare in un'altra scheda perché il pulsante "Incolla" sparisse. _(**Origine / contributo**: Regione Emilia-Romagna)_
+- Migliorata l'accessibilità della timeline delle date nella pagina del Bando: le date ora vengono lette correttamente dagli screen reader.
 - Aggiunto un nome accessibile alla barra di avanzamento della lettura nell'indice della pagina, così gli screen reader la annunciano correttamente.
 
 ## Versione 12.15.1 (01/09/2026)
