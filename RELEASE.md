@@ -48,6 +48,10 @@
 - Nei blocchi "Card con immagine" e "Alert" l'immagine ora si carica dal computer o si sceglie tra quelle già presenti nel sito, e viene salvata come contenuto Immagine dentro la pagina invece di essere incorporata nella pagina stessa. In questo modo le pagine sono molto più leggere e l'immagine viene mostrata con miniature ottimizzate per le diverse dimensioni dello schermo. Le immagini inserite in precedenza continuano a vedersi come prima; nella barra laterale di modifica del blocco un avviso segnala che sono nel vecchio formato e possono essere sostituite caricandone o selezionandone una nuova.
 
 ## Versione X.X.X (dd/mm/yyyy)
+### Fix
+
+- Nel messaggio di ringraziamento del blocco Form, i campi di tipo checkbox vengono mostrati come "Sì" o "No" invece di "true"/"false", anche quando la casella non è stata spuntata. _(**Origine / contributo**: Regione Emilia-Romagna)_
+
 ## Versione 12.18.1 (03/12/2026)
 
 - Sistemato un problema di allineamento delle voci nel megamenu. _(**Origine / contributo**: Regione Emilia-Romagna)_
