@@ -1,5 +1,50 @@
 # Changelog
 
+## [12.19.3](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.2...v12.19.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* megamenu external link styles ([05dcbc0](https://github.com/RedTurtle/design-comuni-plone-theme/commit/05dcbc06d61a5ef4981967d5de0ea981745f5dda))
+
+
+### Maintenance
+
+* preparing release 12.19.3 ([52d483a](https://github.com/RedTurtle/design-comuni-plone-theme/commit/52d483a22a5ef7cc34b1beb1ad9d8f7cb32f1064))
+
+## [12.19.2](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.1...v12.19.2) (2026-12-11)
+
+
+### Maintenance
+
+* fix publicode ([9dc6fba](https://github.com/RedTurtle/design-comuni-plone-theme/commit/9dc6fbaae4ab395d1a15f2467fdc473a9857b31f))
+
+## [12.19.1](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.0...v12.19.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* megamenu navRoot with only 1 children ([1e8327d](https://github.com/RedTurtle/design-comuni-plone-theme/commit/1e8327d6bfeb3a4d838d5968b91485e98e75d77e))
+
+## [12.19.0](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.18.1...v12.19.0) (2026-12-10)
+
+
+### Features
+
+* added prop to hide title in footer ([a7c0bda](https://github.com/RedTurtle/design-comuni-plone-theme/commit/a7c0bda95dbe5045b8d871cc444119ca38c703de))
+
+
+### Bug Fixes
+
+* column break in megamenu ([4aa1e21](https://github.com/RedTurtle/design-comuni-plone-theme/commit/4aa1e2131d2f780a84202c73a7657d9a8f56f356))
+* megamenu a11y for firefox too ([08fa064](https://github.com/RedTurtle/design-comuni-plone-theme/commit/08fa0641348590c91a1f40502fd331cdf1c17320))
+* megamenu items lineheight and brak inside avoid ([8061efc](https://github.com/RedTurtle/design-comuni-plone-theme/commit/8061efc84d24408a4c55adf05a960d28fd1fef7d))
+
+
+### Maintenance
+
+* preparing release 12.19.0 ([62d0203](https://github.com/RedTurtle/design-comuni-plone-theme/commit/62d02030790b37a522a397b6efd62cad900e9e1d))
+
 ## [12.18.1](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.18.0...v12.18.1) (2026-12-03)
 
 
