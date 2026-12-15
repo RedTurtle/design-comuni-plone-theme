@@ -45,7 +45,7 @@
 
 ### Fix
 
-- Nel blocco "Call to action" il pulsante ha la stessa dimensione con e senza immagine di sfondo.
+- Nel blocco "Call to action" il pulsante ha la stessa dimensione con e senza immagine di sfondo. _(**Origine / contributo**: Regione Emilia-Romagna)_
 
 ## Versione 12.18.1 (03/12/2026)
 
