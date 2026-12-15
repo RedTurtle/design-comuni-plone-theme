@@ -45,7 +45,7 @@
 
 ### Fix
 
-- Nel blocco "Call to action" il pulsante ha la stessa dimensione con e senza immagine di sfondo, e ha uno sfondo pieno nel colore primario del sito (o del sottosito).
+- Nel blocco "Call to action" il pulsante ha la stessa dimensione con e senza immagine di sfondo.
 
 ## Versione 12.18.1 (03/12/2026)
 
