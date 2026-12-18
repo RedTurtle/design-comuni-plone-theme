@@ -45,7 +45,7 @@
 
 ### Fix
 
-- Nel blocco "Call to action" il pulsante ha la stessa dimensione con e senza immagine di sfondo.
+- Nel blocco "Call to action" il pulsante ha la stessa dimensione con e senza immagine di sfondo. _(**Origine / contributo**: Regione Emilia-Romagna)_
 - Nel messaggio di ringraziamento del blocco Form, i campi di tipo checkbox vengono mostrati come "Sì" o "No" invece di "true"/"false", anche quando la casella non è stata spuntata. _(**Origine / contributo**: Regione Emilia-Romagna)_
 - Migliorata l'accessibilità della timeline delle date nella pagina del Bando: le date ora vengono lette correttamente dagli screen reader.
 - Nel blocco "Call to action" il pulsante ha la stessa dimensione con e senza immagine di sfondo. _(**Origine / contributo**: Regione Emilia-Romagna)_
