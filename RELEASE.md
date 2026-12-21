@@ -70,6 +70,18 @@
 
 - Nella vista di dettaglio di un'Immagine, il link "Clicca per scaricare l'immagine in dimensione originale" ora avvia correttamente il download del file, invece di aprire l'immagine in una nuova pagina.
 - Corretto il percorso di navigazione (breadcrumb) nelle sezioni che si aggiornano senza ricaricare la pagina: non si accumula più mostrando tutte le sezioni visitate, e indica sempre correttamente la sezione in cui ci si trova.
+## Versione 12.19.4 (21/12/2026)
+
+### Fix
+
+- Nel blocco "Call to action" ora il pulsante ha la stessa dimensione sia che si imposti l'immagine di sfondo, sia che non la si imposti. _(**Origine / contributo**: Regione Emilia-Romagna)_
+- Nel messaggio di ringraziamento del blocco Form, i campi di tipo checkbox vengono mostrati come "Sì" o "No" invece di "true"/"false", anche quando la casella non è stata spuntata. _(**Origine / contributo**: Regione Emilia-Romagna)_
+- Migliorata l'accessibilità della timeline delle date nella pagina del Bando: le date ora vengono lette correttamente dagli screen reader.
+
+## Versione 12.18.1 (03/12/2026)
+
+- Sistemato un problema di allineamento delle voci nel megamenu. _(**Origine / contributo**: Regione Emilia-Romagna)_
+
 ## Versione 12.17.1 (19/11/2026)
 
 ### Fix
