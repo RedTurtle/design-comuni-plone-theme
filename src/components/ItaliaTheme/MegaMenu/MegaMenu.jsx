@@ -41,7 +41,7 @@ const messages = defineMessages({
   },
 });
 
-const MEGAMENU_MAX_ROWS = 8;
+//const MEGAMENU_MAX_ROWS = 8;
 const MEGAMENU_MAX_COLS = 3;
 
 const isActive = (item, pathname) => {
@@ -168,7 +168,7 @@ const MegaMenu = ({ item, pathname, index = 0 }) => {
       }
     }
 
-    const childrenGroups = [];
+    //const childrenGroups = [];
     const items = [];
 
     // const rows = item.navigationRoot?.reduce(
