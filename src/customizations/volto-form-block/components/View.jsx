@@ -21,6 +21,7 @@
  * - the regular fields are validated before captcha.verify(), so an invalid
  *   submit never starts a captcha check (rercaptcha's invisible mode computes
  *   the token inside verify())
+ * - untouched checkboxes are sent as false, with their custom field_id
  */
 
 import React, { useState, useEffect, useReducer, useRef } from 'react';
@@ -286,6 +287,15 @@ const View = ({ data, id, path }) => {
           const formattedFormData = { ...formData };
           data.subblocks.forEach((subblock) => {
             const name = getFieldName(subblock.label, subblock.id);
+            if (subblock.field_type === 'checkbox') {
+              // An untouched checkbox has no value yet: send it as false.
+              formattedFormData[name] = {
+                label: subblock.label,
+                value: false,
+                ...formattedFormData[name],
+                field_id: subblock.field_id,
+              };
+            }
             if (formattedFormData[name]?.value) {
               formattedFormData[name].field_id = subblock.field_id;
               const isAttachment =

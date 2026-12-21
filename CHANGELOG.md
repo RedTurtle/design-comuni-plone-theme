@@ -1,5 +1,79 @@
 # Changelog
 
+## [12.19.4](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.3...v12.19.4) (2026-12-21)
+
+
+### Bug Fixes
+
+* a11y timeline bandi ([#1247](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1247)) ([42f758a](https://github.com/RedTurtle/design-comuni-plone-theme/commit/42f758a7fb9bc7363d28312bff08eaa611e29d3b))
+* cta block with image background btn size and color ([#1246](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1246)) ([1939d41](https://github.com/RedTurtle/design-comuni-plone-theme/commit/1939d41ce1332dd8ffbc53ff8093f5b3fb531e36))
+* show Yes/No for checkbox fields in the form thank-you message ([#1240](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1240)) ([dfdb2ae](https://github.com/RedTurtle/design-comuni-plone-theme/commit/dfdb2ae3f9620fca989632197683576905d47f79))
+
+
+### Maintenance
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#1241](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1241)) ([d315e84](https://github.com/RedTurtle/design-comuni-plone-theme/commit/d315e8404ef39371702398373e60c5a058f2c893))
+* **deps:** bump qs from 6.15.2 to 6.17.1 ([#1232](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1232)) ([671f9e9](https://github.com/RedTurtle/design-comuni-plone-theme/commit/671f9e9396145198101bac683bf0ef9697536199))
+* **deps:** bump semver from 5.7.2 to 5.7.3 ([#1248](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1248)) ([f2cfc19](https://github.com/RedTurtle/design-comuni-plone-theme/commit/f2cfc190ad63ae8fe0e15948f45bd7c273b1945b))
+* preparing release 12.19.4 ([0e0e842](https://github.com/RedTurtle/design-comuni-plone-theme/commit/0e0e84207929f1ef555f81752bcb502b85ebb9a9))
+
+## [12.19.3](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.2...v12.19.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* megamenu external link styles ([05dcbc0](https://github.com/RedTurtle/design-comuni-plone-theme/commit/05dcbc06d61a5ef4981967d5de0ea981745f5dda))
+
+
+### Maintenance
+
+* preparing release 12.19.3 ([52d483a](https://github.com/RedTurtle/design-comuni-plone-theme/commit/52d483a22a5ef7cc34b1beb1ad9d8f7cb32f1064))
+
+## [12.19.2](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.1...v12.19.2) (2026-12-11)
+
+
+### Maintenance
+
+* fix publicode ([9dc6fba](https://github.com/RedTurtle/design-comuni-plone-theme/commit/9dc6fbaae4ab395d1a15f2467fdc473a9857b31f))
+
+## [12.19.1](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.0...v12.19.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* megamenu navRoot with only 1 children ([1e8327d](https://github.com/RedTurtle/design-comuni-plone-theme/commit/1e8327d6bfeb3a4d838d5968b91485e98e75d77e))
+
+## [12.19.0](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.18.1...v12.19.0) (2026-12-10)
+
+
+### Features
+
+* added prop to hide title in footer ([a7c0bda](https://github.com/RedTurtle/design-comuni-plone-theme/commit/a7c0bda95dbe5045b8d871cc444119ca38c703de))
+
+
+### Bug Fixes
+
+* column break in megamenu ([4aa1e21](https://github.com/RedTurtle/design-comuni-plone-theme/commit/4aa1e2131d2f780a84202c73a7657d9a8f56f356))
+* megamenu a11y for firefox too ([08fa064](https://github.com/RedTurtle/design-comuni-plone-theme/commit/08fa0641348590c91a1f40502fd331cdf1c17320))
+* megamenu items lineheight and brak inside avoid ([8061efc](https://github.com/RedTurtle/design-comuni-plone-theme/commit/8061efc84d24408a4c55adf05a960d28fd1fef7d))
+
+
+### Maintenance
+
+* preparing release 12.19.0 ([62d0203](https://github.com/RedTurtle/design-comuni-plone-theme/commit/62d02030790b37a522a397b6efd62cad900e9e1d))
+
+## [12.18.1](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.18.0...v12.18.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* megamenu styles ([c4b2d2e](https://github.com/RedTurtle/design-comuni-plone-theme/commit/c4b2d2ee31e78824720861ae51c52c372f376b9e))
+
+
+### Maintenance
+
+* preparing release 12.18.1 ([4d00031](https://github.com/RedTurtle/design-comuni-plone-theme/commit/4d000314dd0db67827990d77a71c0149a99ef6ea))
+
 ## [12.18.0](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.17.1...v12.18.0) (2026-11-26)
 
 
