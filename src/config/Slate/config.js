@@ -12,6 +12,7 @@ import installLink from 'design-comuni-plone-theme/config/Slate/Link';
 import installHandlers from 'design-comuni-plone-theme/config/Slate/handlers';
 import installDeserializers from 'design-comuni-plone-theme/config/Slate/deserializers';
 import installMarkdownListsFix from 'design-comuni-plone-theme/config/Slate/MarkdownLists';
+import installListBackspaceFix from 'design-comuni-plone-theme/config/Slate/ListBackspace';
 
 export default function applyItaliaSlateConfig(config) {
   installAlignment(config);
@@ -25,6 +26,7 @@ export default function applyItaliaSlateConfig(config) {
   installHandlers(config);
   installDeserializers(config);
   installMarkdownListsFix(config);
+  installListBackspaceFix(config);
 
   //remove callout because there's a Volto's block for it
   delete config.settings.slate.elements.callout;

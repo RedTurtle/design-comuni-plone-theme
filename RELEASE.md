@@ -59,6 +59,7 @@
 - Migliorata l'accessibilità della timeline delle date nella pagina del Bando: le date ora vengono lette correttamente dagli screen reader.
 - Aggiunto un nome accessibile alla barra di avanzamento della lettura nell'indice della pagina, così gli screen reader la annunciano correttamente.
 - Nei campi di testo formattato con più righe (ad esempio il testo delle card del blocco "Icone"), scrivere "- " o "1. " all'inizio di una riga ora trasforma in elenco solo quella riga: prima tutte le righe venivano unite in un unico punto elenco e le righe originali restavano duplicate sotto.
+- Negli stessi campi di testo, premere Backspace all'inizio del primo punto di un elenco ora toglie il punto elenco e lo trasforma in un paragrafo normale: prima non succedeva nulla e si poteva togliere l'elenco solo dalla toolbar.
 
 ## Versione 12.15.1 (01/09/2026)
 
