@@ -1,5 +1,98 @@
 # Changelog
 
+## [12.19.3](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.2...v12.19.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* megamenu external link styles ([05dcbc0](https://github.com/RedTurtle/design-comuni-plone-theme/commit/05dcbc06d61a5ef4981967d5de0ea981745f5dda))
+
+
+### Maintenance
+
+* preparing release 12.19.3 ([52d483a](https://github.com/RedTurtle/design-comuni-plone-theme/commit/52d483a22a5ef7cc34b1beb1ad9d8f7cb32f1064))
+
+## [12.19.2](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.1...v12.19.2) (2026-12-11)
+
+
+### Maintenance
+
+* fix publicode ([9dc6fba](https://github.com/RedTurtle/design-comuni-plone-theme/commit/9dc6fbaae4ab395d1a15f2467fdc473a9857b31f))
+
+## [12.19.1](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.19.0...v12.19.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* megamenu navRoot with only 1 children ([1e8327d](https://github.com/RedTurtle/design-comuni-plone-theme/commit/1e8327d6bfeb3a4d838d5968b91485e98e75d77e))
+
+## [12.19.0](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.18.1...v12.19.0) (2026-12-10)
+
+
+### Features
+
+* added prop to hide title in footer ([a7c0bda](https://github.com/RedTurtle/design-comuni-plone-theme/commit/a7c0bda95dbe5045b8d871cc444119ca38c703de))
+
+
+### Bug Fixes
+
+* column break in megamenu ([4aa1e21](https://github.com/RedTurtle/design-comuni-plone-theme/commit/4aa1e2131d2f780a84202c73a7657d9a8f56f356))
+* megamenu a11y for firefox too ([08fa064](https://github.com/RedTurtle/design-comuni-plone-theme/commit/08fa0641348590c91a1f40502fd331cdf1c17320))
+* megamenu items lineheight and brak inside avoid ([8061efc](https://github.com/RedTurtle/design-comuni-plone-theme/commit/8061efc84d24408a4c55adf05a960d28fd1fef7d))
+
+
+### Maintenance
+
+* preparing release 12.19.0 ([62d0203](https://github.com/RedTurtle/design-comuni-plone-theme/commit/62d02030790b37a522a397b6efd62cad900e9e1d))
+
+## [12.18.1](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.18.0...v12.18.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* megamenu styles ([c4b2d2e](https://github.com/RedTurtle/design-comuni-plone-theme/commit/c4b2d2ee31e78824720861ae51c52c372f376b9e))
+
+
+### Maintenance
+
+* preparing release 12.18.1 ([4d00031](https://github.com/RedTurtle/design-comuni-plone-theme/commit/4d000314dd0db67827990d77a71c0149a99ef6ea))
+
+## [12.18.0](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.17.1...v12.18.0) (2026-11-26)
+
+
+### Features
+
+* let add-ons feed the search page with their own filters ([#1235](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1235)) ([9ffe40a](https://github.com/RedTurtle/design-comuni-plone-theme/commit/9ffe40a3d3664998db1ec6c58d8354dbd1e9b51b))
+
+
+### Bug Fixes
+
+* release log ([#1233](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1233)) ([81b50e4](https://github.com/RedTurtle/design-comuni-plone-theme/commit/81b50e4d61982e293526bea19756d5c783fd8ba2))
+* support rercaptcha's submit-triggered captcha in Form block ([#1141](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1141)) ([155d658](https://github.com/RedTurtle/design-comuni-plone-theme/commit/155d6583e5092a7ef86e8115e6927083f4a7bb8b))
+
+
+### Maintenance
+
+* preparing release 12.18.0 ([0627226](https://github.com/RedTurtle/design-comuni-plone-theme/commit/0627226848315ebd440f533067656198d19ef401))
+
+## [12.17.1](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.17.0...v12.17.1) (2026-11-19)
+
+
+### Bug Fixes
+
+* icon block color text with background-image ([#1224](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1224)) ([f3c9830](https://github.com/RedTurtle/design-comuni-plone-theme/commit/f3c9830684e132803bed457ff429282f44694434))
+* return HTTP 401 for unauthorized content in SSR ([#1217](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1217)) ([abec8a8](https://github.com/RedTurtle/design-comuni-plone-theme/commit/abec8a88746a2a85d010deb90431ca163af0ee61))
+
+
+### Maintenance
+
+* **deps-dev:** bump postcss from 8.4.31 to 8.5.23 ([#1192](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1192)) ([239760a](https://github.com/RedTurtle/design-comuni-plone-theme/commit/239760af73c9c73a9e695909ee60d0c0363319e2))
+* **deps:** bump brace-expansion from 1.1.18 to 1.1.21 ([#1197](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1197)) ([1f44185](https://github.com/RedTurtle/design-comuni-plone-theme/commit/1f441852496961166355a34a8a3fbada14b801c1))
+* **deps:** bump handlebars from 4.7.7 to 4.7.10 ([#1204](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1204)) ([674af5f](https://github.com/RedTurtle/design-comuni-plone-theme/commit/674af5f696978c1dfecd7c5d9c27389e59df2073))
+* **deps:** bump postcss-selector-parser from 6.0.13 to 6.1.5 ([#1216](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1216)) ([d0c4588](https://github.com/RedTurtle/design-comuni-plone-theme/commit/d0c4588cbadc3408794a1c6815e1f21e3f5fe449))
+* preparing release 12.17.1 ([b61353f](https://github.com/RedTurtle/design-comuni-plone-theme/commit/b61353f6d39999753c20a6787e33e8ccaf366fc7))
+* reduce SSR html size by not serializing reduxAsyncConnect in window.__data ([#1220](https://github.com/RedTurtle/design-comuni-plone-theme/issues/1220)) ([9c3d8ce](https://github.com/RedTurtle/design-comuni-plone-theme/commit/9c3d8ce6d3efc5a65d11759a73ad7ea22c7edf15))
+
 ## [12.17.0](https://github.com/RedTurtle/design-comuni-plone-theme/compare/v12.16.2...v12.17.0) (2026-11-02)
 
 

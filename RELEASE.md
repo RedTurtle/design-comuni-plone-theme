@@ -41,14 +41,24 @@
 - ...
  -->
 
-
 ## Versione X.X.X (dd/mm/yyyy)
 
 ### Fix
 
+- Nel blocco "Call to action" il pulsante ha la stessa dimensione con e senza immagine di sfondo. _(**Origine / contributo**: Regione Emilia-Romagna)_
+- Nel messaggio di ringraziamento del blocco Form, i campi di tipo checkbox vengono mostrati come "Sì" o "No" invece di "true"/"false", anche quando la casella non è stata spuntata. _(**Origine / contributo**: Regione Emilia-Romagna)_
+- Migliorata l'accessibilità della timeline delle date nella pagina del Bando: le date ora vengono lette correttamente dagli screen reader.
+- Nel blocco "Call to action" il pulsante ha la stessa dimensione con e senza immagine di sfondo. _(**Origine / contributo**: Regione Emilia-Romagna)_
+
+## Versione 12.18.1 (03/12/2026)
+
+- Sistemato un problema di allineamento delle voci nel megamenu. _(**Origine / contributo**: Regione Emilia-Romagna)_
+
+## Versione 12.17.1 (19/11/2026)
+
+### Fix
+
 - Nel blocco "Icone" con immagine di sfondo, il colore di sfondo scelto viene usato per definire il colore del titolo e della descrizione per essere leggibile. _(**Origine / contributo**: Regione Emilia-Romagna)_
-
-
 
 ## Versione 12.17.0 (02/11/2026)
 
@@ -69,7 +79,6 @@
 
 - Nel blocco "Alert" è possibile impostare un periodo di visualizzazione (data e ora di inizio e di scadenza): fuori da quel periodo l'alert non viene mostrato ai visitatori. Se non viene impostato nessun periodo, l'alert è sempre visibile.
 
-
 ## Versione 12.16.1 (20/10/2026)
 
 ### Novità
@@ -79,6 +88,7 @@
 ### Fix
 
 - Sistemato il link per la ricerca delle icone sul sito di FontAwesome. _(**Origine / contributo**: Regione Emilia-Romagna)_
+- Sistemato il livello di intestazione dei titoli per la sezione 'Argomenti' del tipo di contenuto Servizio.
 
 ## Versione 12.16.0 (23/09/2026)
 
