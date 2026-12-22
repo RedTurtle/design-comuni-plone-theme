@@ -191,7 +191,7 @@ const UniversalLink = ({
               id: 'opensInNewTab',
             })}`}
             size="xs"
-            className="ms-1 align-sub external-link"
+            className="ms-1 align-top external-link"
           />
         )}
       </a>

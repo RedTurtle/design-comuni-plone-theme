@@ -41,6 +41,10 @@
 - ...
  -->
 
+## Versione x.x.x (xx/xx/xxxx)
+
+- Nei link esterni che contengono alcune parole con stile grassetto/italico/sottolineato, ora la spaziatura fra le parole è corretta. _(**Origine / contributo**: Regione Emilia-Romagna)_
+
 ## Versione 12.19.4 (21/12/2026)
 
 ### Fix

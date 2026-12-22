@@ -163,7 +163,7 @@ iframe {
 */
 @supports (-webkit-appearance: none) {
   a.with-external-link-icon {
-    display: inline-flex; /* Evita problemi con inline-block */
+    display: inline; /* Evita problemi con inline-block */
     position: relative; /* Forza Safari a calcolare il layout reflow correttamente */
   }
 }
@@ -424,10 +424,10 @@ svg.external-link {
 }
 
 .public-ui
-  .it-header-slim-wrapper
-  .it-header-slim-wrapper-content
-  .it-header-slim-right-zone.header-slim-right-zone
-  .login-button {
+.it-header-slim-wrapper
+.it-header-slim-wrapper-content
+.it-header-slim-right-zone.header-slim-right-zone
+.login-button {
   @media (min-width: #{map-get($grid-breakpoints, md)}) and (max-width:#{map-get($grid-breakpoints, xl)}) {
     flex: unset;
   }
