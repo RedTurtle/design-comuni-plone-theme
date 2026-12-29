@@ -44,6 +44,7 @@
 ## Versione x.x.x (xx/xx/xxxx)
 
 - Nei link esterni che contengono alcune parole con stile grassetto/italico/sottolineato, ora la spaziatura fra le parole è corretta. _(**Origine / contributo**: Regione Emilia-Romagna)_
+- Nel menu principale e nel menu secondario la voce della sezione in cui ci si trova ora viene annunciata correttamente dagli screen reader come pagina corrente.
 
 ## Versione 12.19.4 (21/12/2026)
 

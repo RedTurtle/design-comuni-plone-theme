@@ -477,12 +477,6 @@ msgstr ""
 msgid "Medio"
 msgstr ""
 
-#: components/ItaliaTheme/MegaMenu/MegaMenu
-#: components/ItaliaTheme/MenuSecondary/MenuSecondary
-# defaultMessage: Menu selezionato
-msgid "Menu selezionato"
-msgstr "Menu selected"
-
 #: components/ItaliaTheme/Blocks/Calendar/ListingSidebar
 #: components/ItaliaTheme/manage/Widgets/LocationFiltersWidget
 # defaultMessage: Mostra i filtri per luogo
