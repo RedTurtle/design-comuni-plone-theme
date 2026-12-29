@@ -44,6 +44,7 @@
 ## Versione x.x.x (xx/xx/xxxx)
 
 - Nei link esterni che contengono alcune parole con stile grassetto/italico/sottolineato, ora la spaziatura fra le parole è corretta. _(**Origine / contributo**: Regione Emilia-Romagna)_
+- Nel blocco "Argomenti in evidenza" il pulsante "Vedi tutti" ora indica agli screen reader la sua destinazione ("Vedi tutti gli argomenti").
 
 ## Versione 12.19.4 (21/12/2026)
 

@@ -4948,6 +4948,11 @@ msgstr "Lugares"
 msgid "view_all"
 msgstr "Ver todo"
 
+#: components/ItaliaTheme/Blocks/ArgumentsInEvidence/BottomBody
+# defaultMessage: Vedi tutti gli argomenti
+msgid "view_all_arguments"
+msgstr "Ver todos los temas"
+
 #: components/ItaliaTheme/View/Commons/LocationsMap
 # defaultMessage: Vedi su Apple Maps
 msgid "view_on_applemaps"
