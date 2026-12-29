@@ -50,7 +50,7 @@ const FooterNavigation = () => {
               widths={['xs', 'sm', 'md', 'lg', 'xl']}
               key={item.url}
             >
-              <h4>
+              <h3 className="h4">
                 <SectionIcon
                   section={item.url}
                   iconProps={{
@@ -69,7 +69,7 @@ const FooterNavigation = () => {
                 >
                   {item.title}
                 </UniversalLink>
-              </h4>
+              </h3>
               {/* DEPRECATED: isFooterCollapsed to be removed in version 12 */}
               {!config.settings.isFooterCollapsed &&
                 config.settings.siteProperties.footerNavigationDepth > 1 &&
