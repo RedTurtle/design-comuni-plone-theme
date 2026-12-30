@@ -43,6 +43,15 @@
 
 ## Versione x.x.x (xx/xx/xxxx)
 
+### Migliorie
+
+- Nei blocchi "Card con immagine" e "Alert" l'immagine ora si carica dal computer o si sceglie tra quelle già presenti nel sito, e viene salvata come contenuto Immagine dentro la pagina invece di essere incorporata nella pagina stessa. In questo modo le pagine sono molto più leggere e l'immagine viene mostrata con miniature ottimizzate per le diverse dimensioni dello schermo. Le immagini inserite in precedenza continuano a vedersi come prima; nella barra laterale di modifica del blocco un avviso segnala che sono nel vecchio formato e possono essere sostituite caricandone o selezionandone una nuova.
+
+### Fix
+
+- I blocchi copiati o tagliati restano disponibili da incollare anche se nel browser sono aperte altre schede dello stesso sito: prima bastava navigare in un'altra scheda perché il pulsante "Incolla" sparisse. _(**Origine / contributo**: Regione Emilia-Romagna)_
+- Aggiunto un nome accessibile alla barra di avanzamento della lettura nell'indice della pagina, così gli screen reader la annunciano correttamente.
+- Corretto il percorso di navigazione (breadcrumb) nelle sezioni che si aggiornano senza ricaricare la pagina: non si accumula più mostrando tutte le sezioni visitate, e indica sempre correttamente la sezione in cui ci si trova.
 - Nei link esterni che contengono alcune parole con stile grassetto/italico/sottolineato, ora la spaziatura fra le parole è corretta. _(**Origine / contributo**: Regione Emilia-Romagna)_
 - Nel blocco "Argomenti in evidenza" il pulsante "Vedi tutti" ora indica agli screen reader la sua destinazione ("Vedi tutti gli argomenti").
 - Nel menu principale e nel menu secondario la voce della sezione in cui ci si trova ora viene annunciata correttamente dagli screen reader come pagina corrente.
