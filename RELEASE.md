@@ -44,6 +44,7 @@
 ## Versione x.x.x (xx/xx/xxxx)
 
 - Nei link esterni che contengono alcune parole con stile grassetto/italico/sottolineato, ora la spaziatura fra le parole è corretta. _(**Origine / contributo**: Regione Emilia-Romagna)_
+- Nel blocco "Argomenti in evidenza" il pulsante "Vedi tutti" ora indica agli screen reader la sua destinazione ("Vedi tutti gli argomenti").
 - Nel menu principale e nel menu secondario la voce della sezione in cui ci si trova ora viene annunciata correttamente dagli screen reader come pagina corrente.
 - Migliorata l'accessibilità del footer: i titoli delle sezioni di navigazione ora sono titoli di livello 3 invece che di livello 4.
 
