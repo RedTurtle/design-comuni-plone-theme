@@ -489,12 +489,6 @@ msgstr ""
 msgid "Medio"
 msgstr ""
 
-#: components/ItaliaTheme/MegaMenu/MegaMenu
-#: components/ItaliaTheme/MenuSecondary/MenuSecondary
-# defaultMessage: Menu selezionato
-msgid "Menu selezionato"
-msgstr "Menu sélectionné"
-
 #: components/ItaliaTheme/Blocks/Calendar/ListingSidebar
 #: components/ItaliaTheme/manage/Widgets/LocationFiltersWidget
 # defaultMessage: Mostra i filtri per luogo
@@ -4965,6 +4959,11 @@ msgstr "Lieux"
 # defaultMessage: Vedi tutti
 msgid "view_all"
 msgstr "Voir tous"
+
+#: components/ItaliaTheme/Blocks/ArgumentsInEvidence/BottomBody
+# defaultMessage: Vedi tutti gli argomenti
+msgid "view_all_arguments"
+msgstr "Voir tous les sujets"
 
 #: components/ItaliaTheme/View/Commons/LocationsMap
 # defaultMessage: Vedi su Apple Maps
