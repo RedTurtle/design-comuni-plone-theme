@@ -477,12 +477,6 @@ msgstr "Rendi la tabella ordinabile"
 msgid "Medio"
 msgstr "Medio"
 
-#: components/ItaliaTheme/MegaMenu/MegaMenu
-#: components/ItaliaTheme/MenuSecondary/MenuSecondary
-# defaultMessage: Menu selezionato
-msgid "Menu selezionato"
-msgstr "Menu selezionato"
-
 #: components/ItaliaTheme/Blocks/Calendar/ListingSidebar
 #: components/ItaliaTheme/manage/Widgets/LocationFiltersWidget
 # defaultMessage: Mostra i filtri per luogo

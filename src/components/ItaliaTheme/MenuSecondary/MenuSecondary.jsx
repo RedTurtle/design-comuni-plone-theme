@@ -5,22 +5,13 @@
 
 import React, { useEffect } from 'react';
 import { isMatch } from 'lodash';
-import { useIntl, defineMessages } from 'react-intl';
 import { useDispatch, useSelector } from 'react-redux';
 import { getSecondaryMenu, getItemsByPath } from 'volto-secondarymenu';
 import { flattenToAppURL } from '@plone/volto/helpers';
 import { UniversalLink } from '@plone/volto/components';
 import { Nav, NavItem, NavLink } from 'design-react-kit';
 
-const messages = defineMessages({
-  menu_selected: {
-    id: 'Menu selezionato',
-    defaultMessage: 'Menu selezionato',
-  },
-});
-
 const MenuSecondary = ({ pathname }) => {
-  const intl = useIntl();
   const dispatch = useDispatch();
 
   const menuItems = useSelector((state) => state.secondaryMenu?.result);
@@ -57,17 +48,13 @@ const MenuSecondary = ({ pathname }) => {
                   isMenuActive(url) ? 'focus--mouse megamenu' : 'megamenu'
                 }
                 active={isMenuActive(url)}
+                aria-current={isMenuActive(url) ? 'page' : undefined}
                 data-element={item.id_lighthouse}
               >
                 <span
                   className={item.inEvidence ? 'fw-bold' : ''}
                   dangerouslySetInnerHTML={{ __html: item.title }}
                 ></span>
-                {isMenuActive(url) && (
-                  <span className="visually-hidden">
-                    {intl.formatMessage(messages.menu_selected)}
-                  </span>
-                )}
               </NavLink>
             </NavItem>
           );
