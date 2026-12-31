@@ -9,6 +9,10 @@ const messages = defineMessages({
     id: 'view_all',
     defaultMessage: 'Vedi tutti',
   },
+  view_all_arguments: {
+    id: 'view_all_arguments',
+    defaultMessage: 'Vedi tutti gli argomenti',
+  },
   otherArguments: {
     id: 'otherArguments',
     defaultMessage: 'ALTRI ARGOMENTI',
@@ -58,6 +62,7 @@ const BottomBody = ({ data, intl, hasArguments }) => {
             tag={UniversalLink}
             href="/argomenti"
             className="view-all text-decoration-none"
+            aria-label={intl?.formatMessage(messages.view_all_arguments)}
           >
             {intl?.formatMessage(messages.view_all)}
           </Button>

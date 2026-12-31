@@ -31,10 +31,6 @@ import config from '@plone/volto/registry';
 import { useMegaMenuKeyboard } from 'design-comuni-plone-theme/components/ItaliaTheme/MegaMenu/utils';
 
 const messages = defineMessages({
-  menu_selected: {
-    id: 'Menu selezionato',
-    defaultMessage: 'Menu selezionato',
-  },
   view_all: {
     id: 'Vedi tutto',
     defaultMessage: 'Vedi tutto',
@@ -129,14 +125,9 @@ const MegaMenu = ({ item, pathname, index = 0 }) => {
           tag={UniversalLink}
           data-element={item.id_lighthouse}
           active={isItemActive}
-          aria-label={item.title}
+          aria-current={isItemActive ? 'page' : undefined}
         >
           <span dangerouslySetInnerHTML={{ __html: item.title }}></span>
-          {isItemActive && (
-            <span className="visually-hidden">
-              {intl.formatMessage(messages.menu_selected)}
-            </span>
-          )}
         </NavLink>
       </NavItem>
     ) : null;

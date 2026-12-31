@@ -45,18 +45,11 @@
 
 ### Migliorie
 
-- Ora in un pannello di controllo, se si clicca sul pulsante "Annulla" nella toolbar torna sempre alla pagina principale dei pannelli di controllo. _(**Origine / contributo**: Regione Emilia-Romagna)_
-
-- Nel blocco "RSS" è stato uniformato lo stile della card a quella del blocco "Elenco", con la possibilità di decidere se mostrare la data
-  e la descrizione della card. Inoltre, è possibile scegliere se mostrare 3 o 4 card per riga.
-
 - Nei blocchi "Card con immagine" e "Alert" l'immagine ora si carica dal computer o si sceglie tra quelle già presenti nel sito, e viene salvata come contenuto Immagine dentro la pagina invece di essere incorporata nella pagina stessa. In questo modo le pagine sono molto più leggere e l'immagine viene mostrata con miniature ottimizzate per le diverse dimensioni dello schermo. Le immagini inserite in precedenza continuano a vedersi come prima; nella barra laterale di modifica del blocco un avviso segnala che sono nel vecchio formato e possono essere sostituite caricandone o selezionandone una nuova.
 
 ### Fix
 
-- Nel blocco "Icone" con immagine di sfondo, il colore di sfondo scelto viene usato per definite il colore del titolo e della descrizione per essere leggibile. _(**Origine / contributo**: Regione Emilia-Romagna)_
 - I blocchi copiati o tagliati restano disponibili da incollare anche se nel browser sono aperte altre schede dello stesso sito: prima bastava navigare in un'altra scheda perché il pulsante "Incolla" sparisse. _(**Origine / contributo**: Regione Emilia-Romagna)_
-- Migliorata l'accessibilità della timeline delle date nella pagina del Bando: le date ora vengono lette correttamente dagli screen reader.
 - Aggiunto un nome accessibile alla barra di avanzamento della lettura nell'indice della pagina, così gli screen reader la annunciano correttamente.
 - Nei campi di testo formattato con più righe (ad esempio il testo delle card del blocco "Icone"), scrivere "- " o "1. " all'inizio di una riga ora trasforma in elenco solo quella riga: prima tutte le righe venivano unite in un unico punto elenco e le righe originali restavano duplicate sotto.
 - Negli stessi campi di testo, premere Backspace all'inizio del primo punto di un elenco ora toglie il punto elenco e lo trasforma in un paragrafo normale: prima non succedeva nulla e si poteva togliere l'elenco solo dalla toolbar.
@@ -72,6 +65,11 @@
 
 - Nella vista di dettaglio di un'Immagine, il link "Clicca per scaricare l'immagine in dimensione originale" ora avvia correttamente il download del file, invece di aprire l'immagine in una nuova pagina.
 - Corretto il percorso di navigazione (breadcrumb) nelle sezioni che si aggiornano senza ricaricare la pagina: non si accumula più mostrando tutte le sezioni visitate, e indica sempre correttamente la sezione in cui ci si trova.
+- Nei link esterni che contengono alcune parole con stile grassetto/italico/sottolineato, ora la spaziatura fra le parole è corretta. _(**Origine / contributo**: Regione Emilia-Romagna)_
+- Nel blocco "Argomenti in evidenza" il pulsante "Vedi tutti" ora indica agli screen reader la sua destinazione ("Vedi tutti gli argomenti").
+- Nel menu principale e nel menu secondario la voce della sezione in cui ci si trova ora viene annunciata correttamente dagli screen reader come pagina corrente.
+- Migliorata l'accessibilità del footer: i titoli delle sezioni di navigazione ora sono titoli di livello 3 invece che di livello 4.
+
 ## Versione 12.19.4 (21/12/2026)
 
 ### Fix
