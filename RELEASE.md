@@ -51,6 +51,19 @@
 
 - I blocchi copiati o tagliati restano disponibili da incollare anche se nel browser sono aperte altre schede dello stesso sito: prima bastava navigare in un'altra scheda perché il pulsante "Incolla" sparisse. _(**Origine / contributo**: Regione Emilia-Romagna)_
 - Aggiunto un nome accessibile alla barra di avanzamento della lettura nell'indice della pagina, così gli screen reader la annunciano correttamente.
+- Nei campi di testo formattato con più righe (ad esempio il testo delle card del blocco "Icone"), scrivere "- " o "1. " all'inizio di una riga ora trasforma in elenco solo quella riga: prima tutte le righe venivano unite in un unico punto elenco e le righe originali restavano duplicate sotto.
+- Negli stessi campi di testo, premere Backspace all'inizio del primo punto di un elenco ora toglie il punto elenco e lo trasforma in un paragrafo normale: prima non succedeva nulla e si poteva togliere l'elenco solo dalla toolbar.
+- Nel blocco "Call to action" il pulsante ha ora la stessa dimensione sia nella versione con immagine di sfondo che in quella senza immagine di sfondo. _(**Origine / contributo**: Regione Emilia-Romagna)_
+
+## Versione 12.15.1 (01/09/2026)
+
+### Migliorie
+
+- Nel blocco "Cerca", il filtro per intervallo di date ora usa lo stesso calendario già in uso nel blocco di ricerca bandi/pubblicazioni; inoltre, il filtro per data adesso include l'intera giornata finale selezionata. _(**Origine / contributo**: Regione Emilia-Romagna)_
+
+### Fix
+
+- Nella vista di dettaglio di un'Immagine, il link "Clicca per scaricare l'immagine in dimensione originale" ora avvia correttamente il download del file, invece di aprire l'immagine in una nuova pagina.
 - Corretto il percorso di navigazione (breadcrumb) nelle sezioni che si aggiornano senza ricaricare la pagina: non si accumula più mostrando tutte le sezioni visitate, e indica sempre correttamente la sezione in cui ci si trova.
 - Nei link esterni che contengono alcune parole con stile grassetto/italico/sottolineato, ora la spaziatura fra le parole è corretta. _(**Origine / contributo**: Regione Emilia-Romagna)_
 - Nel blocco "Argomenti in evidenza" il pulsante "Vedi tutti" ora indica agli screen reader la sua destinazione ("Vedi tutti gli argomenti").

@@ -13,6 +13,7 @@ import {
   getPreviousVoltoBlock,
   createDefaultBlock,
   getCurrentListItem,
+  createEmptyParagraph,
 } from '@plone/volto-slate/utils';
 import config from '@plone/volto/registry';
 
@@ -222,10 +223,7 @@ const handleBreak = (props) => {
       } else {
         props.event.preventDefault();
         props.event.stopPropagation();
-        Editor.insertNode(props.editor, {
-          type: 'paragraph',
-          children: [{ text: '' }],
-        });
+        Editor.insertNode(props.editor, createEmptyParagraph());
         ret = true;
       }
     }
