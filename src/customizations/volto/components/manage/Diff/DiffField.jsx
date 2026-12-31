@@ -3,13 +3,18 @@
  * @module components/manage/Diff/DiffField
  */
 /*
- * original: https://raw.githubusercontent.com/plone/volto/19.4.1/packages/volto/src/components/manage/Diff/DiffField.jsx
+ * original: https://raw.githubusercontent.com/plone/volto/19.7.0/packages/volto/src/components/manage/Diff/DiffField.jsx
  *
  * CUSTOMIZATIONS:
  * - Overhaul all logic and html, use something that actually does the job
  * - Still need to test dates, images not being shown correctly, might revert
  *   to filename if the solution to this bug is not quick and easy
  * - Backend has to fix history, RelList fields not appearing in response
+ * - Blocks are rendered and compared all together: upstream (since 19.5.0)
+ *   compares them one by one. Changes in the blocks order only (blocks_layout)
+ *   are shown in the blocks field, as upstream does.
+ * - The upstream 19.5.0 fix in `splitWords` (text after an image marked as
+ *   changed) is not needed: we use htmldiff-js instead of splitWords.
  */
 
 import React, { useMemo } from 'react';
@@ -69,7 +74,12 @@ const DiffField = ({
   const diffs = useMemo(() => {
     let parts;
 
-    if (isEqual(one, two) || field === 'blocks_layout') return null;
+    // Moved blocks only change blocks_layout, the blocks field stays the same
+    const blocksMoved =
+      field === 'blocks' &&
+      !isEqual(contentOne?.blocks_layout, contentTwo?.blocks_layout);
+    if ((isEqual(one, two) && !blocksMoved) || field === 'blocks_layout')
+      return null;
     if (schema?.widget) {
       switch (schema.widget) {
         case 'richtext':
