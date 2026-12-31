@@ -45,7 +45,8 @@
     "release-major-alpha": "release-it major --disable-metrics --preRelease=alpha",
     "release-alpha": "release-it --disable-metrics --preRelease=alpha",
     "release": "release-it --disable-metrics",
-    "test": "make test"
+    "test": "make test",
+    "check:customizations": "node scripts/check-customizations.js"
   },
   "prettier": {
     "trailingComma": "all",

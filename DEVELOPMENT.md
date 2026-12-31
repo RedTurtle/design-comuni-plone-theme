@@ -44,6 +44,23 @@ By default, runs tests related to files changed since the last commit.
 Runs the test i18n runner which extracts all the translation strings and
 generates the needed files.
 
+### `yarn check:customizations`
+
+Every file in `src/customizations` must declare, in a comment at the top, the upstream source it overrides, at the same version required by `package.json`:
+
+```js
+/**
+ * original: https://raw.githubusercontent.com/plone/volto/<version>/packages/volto/src/<path>
+ *
+ * CUSTOMIZATIONS:
+ * - what has been changed and why
+ */
+```
+
+This command lists the files where the comment is missing or refers to a different version (test files are excluded).
+When upgrading Volto or an add-on, compare each customization with the new upstream source before updating the version in the comment.
+The same check runs in CI on pull requests; for now it only reports warnings.
+
 ## Release
 
 It is all configured for [release-it](https://github.com/release-it/release-it) and uses conventional changelog (see [COMMITLINT.md](./COMMITLINT.md)).

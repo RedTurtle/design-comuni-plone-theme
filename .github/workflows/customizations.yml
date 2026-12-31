@@ -1,0 +1,25 @@
+name: Customizations check
+on:
+  pull_request:
+    paths:
+      - 'src/customizations/**'
+      - 'package.json'
+      - 'scripts/check-customizations.js'
+      - '.github/workflows/customizations.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  customizations:
+    name: Check references to original sources
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      # Only warnings for now: the findings never fail the job
+      - run: node scripts/check-customizations.js
