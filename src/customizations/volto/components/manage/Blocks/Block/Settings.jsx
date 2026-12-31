@@ -1,5 +1,5 @@
 /*
- * original: https://raw.githubusercontent.com/plone/volto/19.1.5/packages/volto/src/components/manage/Blocks/Block/Settings.jsx
+ * original: https://raw.githubusercontent.com/plone/volto/19.7.0/packages/volto/src/components/manage/Blocks/Block/Settings.jsx
  *
  * CUSTOMIZATIONS:
  * - Pass block={block} to BlockDataForm: the original core code omits it, so

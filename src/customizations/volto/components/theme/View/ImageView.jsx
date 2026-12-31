@@ -1,6 +1,9 @@
 /**
  * Image view component.
  * @module components/theme/View/ImageView
+ */
+/*
+ * original: https://raw.githubusercontent.com/plone/volto/19.7.0/packages/volto/src/components/theme/View/ImageView.jsx
  *
  * CUSTOMIZATIONS:
  * - aggiunto l'attributo `download` al link sotto l'immagine: senza, il click

@@ -1,5 +1,5 @@
 /*
- * original: https://raw.githubusercontent.com/RedTurtle/volto-feedback/v0.7.2/src/components/FeedbackForm/Steps/Commons/FormHeader.jsx
+ * original: https://raw.githubusercontent.com/RedTurtle/volto-feedback/v0.7.4/src/components/FeedbackForm/Steps/Commons/FormHeader.jsx
  *
  * CUSTOMIZATIONS:
  * - flattened the upstream `Commons/FormHeader.jsx` file into a single

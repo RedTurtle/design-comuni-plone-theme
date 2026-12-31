@@ -1,5 +1,5 @@
 /*
- * original: https://raw.githubusercontent.com/collective/volto-gdpr-privacy/v2.3.4/src/components/CookieBanner/ui/Container.jsx
+ * original: https://raw.githubusercontent.com/collective/volto-gdpr-privacy/v2.4.0/src/components/CookieBanner/ui/Container.jsx
  *
  * CUSTOMIZATIONS:
  * - customized to use design-react-kit's Container instead of semantic-ui-react's Container

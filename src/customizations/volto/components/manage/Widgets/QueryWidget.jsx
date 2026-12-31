@@ -1,11 +1,14 @@
 /**
  * QuerystringWidget component.
  * @module components/manage/Widgets/QuerystringWidget
- * 
-  CUSTOMIZATIONS:
-  mostrato il campo "Profondità di ricerca" anche per il criterio Posizione
-  con percorso relativo e tradotta la label
-*/
+ */
+/*
+ * original: https://raw.githubusercontent.com/plone/volto/19.7.0/packages/volto/src/components/manage/Widgets/QueryWidget.jsx
+ *
+ * CUSTOMIZATIONS:
+ * - mostrato il campo "Profondità di ricerca" anche per il criterio Posizione
+ *   con percorso relativo e tradotta la label
+ */
 
 import React, { Component } from 'react';
 import PropTypes from 'prop-types';

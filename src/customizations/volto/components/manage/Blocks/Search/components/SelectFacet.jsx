@@ -1,5 +1,5 @@
 /*
- * original: https://raw.githubusercontent.com/plone/volto/19.4.1/packages/volto/src/components/manage/Blocks/Search/components/SelectFacet.jsx
+ * original: https://raw.githubusercontent.com/plone/volto/19.7.0/packages/volto/src/components/manage/Blocks/Search/components/SelectFacet.jsx
  *
  * CUSTOMIZATIONS:
  * - Agid styling: replaced the lazy-loaded react-select (injectLazyLibs('reactSelect')) styled via
