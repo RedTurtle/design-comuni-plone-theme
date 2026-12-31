@@ -1,5 +1,5 @@
 /*
- * original: https://raw.githubusercontent.com/collective/volto-gdpr-privacy/v2.3.4/src/components/CookieBanner/ui/Button.jsx
+ * original: https://raw.githubusercontent.com/collective/volto-gdpr-privacy/v2.4.0/src/components/CookieBanner/ui/Button.jsx
  *
  * CUSTOMIZATIONS:
  * - customized to use design-react-kit's Button instead of semantic-ui-react's Button

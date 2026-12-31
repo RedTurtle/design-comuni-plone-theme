@@ -2,7 +2,7 @@
  * ObjectBrowserBody component.
  * @module components/manage/Sidebar/ObjectBrowserBody
  *
- * original: https://raw.githubusercontent.com/plone/volto/19.4.1/packages/volto/src/components/manage/Sidebar/ObjectBrowserBody.jsx
+ * original: https://raw.githubusercontent.com/plone/volto/19.7.0/packages/volto/src/components/manage/Sidebar/ObjectBrowserBody.jsx
  *
  * CUSTOMIZATIONS:
  * - Tooltip on breadcrumbs
